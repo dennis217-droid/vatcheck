@@ -11,7 +11,7 @@ Rates and thresholds are sourced from official government tax authorities (HMRC,
 - [VAT/GST threshold checker](https://vatchecker.org/): Enter revenue, country, and business type to get an instant plain-English answer on whether VAT/GST registration is required.
 - [Invoice generator](https://vatchecker.org/invoice.html): Create a compliant VAT/GST invoice for any of the 10 supported countries, with the correct legally-required title wording per country (e.g. "Tax Invoice" for Australia/NZ/India/South Africa, "VAT Invoice" for UK/Ireland).
 - [Reverse VAT calculator](https://vatchecker.org/reverse-vat.html): Extract the net price and VAT amount from a VAT-inclusive total, or add VAT to a net price.
-- [VAT number validator](https://vatchecker.org/vat-validator.html): Validate EU VAT numbers live against the European Commission's VIES database.
+- [VAT number validator](https://vatchecker.org/vat-validator.html): Validate VAT numbers from all 27 EU countries live against the European Commission's VIES database.
 - [VAT/GST filing deadline calendar](https://vatchecker.org/vat-deadlines.html): Live countdown to your next return due date, calculated per-country and per-filing-frequency.
 - [Country VAT/GST rate guide](https://vatchecker.org/country-guides.html): Sortable comparison table of rates, thresholds, and filing rules across all 10 countries.
 

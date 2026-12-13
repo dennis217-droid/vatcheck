@@ -1,11 +1,16 @@
 // Same-origin proxy for the EU VIES check: VIES sends no CORS header, so browsers cannot call it directly.
-const MEMBER_STATES = ['DE', 'IE', 'IT', 'NL'];
+// VIES uses EL, not GR, for Greece.
+const MEMBER_STATES = [
+  'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI',
+  'FR', 'DE', 'EL', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU',
+  'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE',
+];
 
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   const ms = String(req.query.ms || '').toUpperCase();
   const vat = String(req.query.vat || '').toUpperCase();
-  if (req.method !== 'GET' || !MEMBER_STATES.includes(ms) || !/^[A-Z0-9]{8,12}$/.test(vat)) {
+  if (req.method !== 'GET' || !MEMBER_STATES.includes(ms) || !/^[A-Z0-9]{2,12}$/.test(vat)) {
     return res.status(400).json({ error: 'bad_request' });
   }
   try {

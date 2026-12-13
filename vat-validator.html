@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VAT Number Validator — VATchecker</title>
-<meta name="description" content="Validate EU VAT numbers instantly via the official VIES database. Free, no signup.">
+<title>EU VAT Number Validator — Check All 27 Countries | VATchecker</title>
+<meta name="description" content="Check a VAT number from any of the 27 EU countries against the official VIES database. Free, instant, no signup.">
 <link rel="canonical" href="https://vatchecker.org/vat-validator.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vatchecker.org/vat-validator.html">
-<meta property="og:title" content="VAT Number Validator — VATchecker">
-<meta property="og:description" content="Validate EU VAT numbers instantly via the official VIES database. Free, no signup.">
+<meta property="og:title" content="EU VAT Number Validator — Check All 27 Countries | VATchecker">
+<meta property="og:description" content="Check a VAT number from any of the 27 EU countries against the official VIES database. Free, instant, no signup.">
 <meta property="og:site_name" content="VATchecker">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="VAT Number Validator — VATchecker">
-<meta name="twitter:description" content="Validate EU VAT numbers instantly via the official VIES database. Free, no signup.">
+<meta name="twitter:title" content="EU VAT Number Validator — Check All 27 Countries | VATchecker">
+<meta name="twitter:description" content="Check a VAT number from any of the 27 EU countries against the official VIES database. Free, instant, no signup.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <script async src="https://fundingchoicesmessages.google.com/i/pub-7944546027612121?ers=1"></script>
 <script>(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script>
@@ -128,6 +128,7 @@
     outline: 2px solid var(--accent);
     outline-offset: 2px;
   }
+  .format-guide { min-width: 0; max-width: 100%; }
 </style>
 <script type="application/ld+json">
 {
@@ -191,7 +192,7 @@
 <div class="hero">
   <div class="hero-eyebrow">Free tool — instant results</div>
   <h1>VAT Number Validator</h1>
-  <p>Check if a VAT number is valid. EU numbers are verified live via the official VIES database.</p>
+  <p>Check if a VAT number is valid. Numbers from all 27 EU countries are verified live via the official VIES database.</p>
 </div>
 
 <div class="ad-slot" style="max-width:820px;margin:0 auto 1.5rem;padding:0 1.5rem">
@@ -224,10 +225,33 @@
         <label for="v-country">Country</label>
         <select id="v-country" onchange="onCountryChange()">
           <optgroup label="EU (live VIES check)">
-            <option value="DE">🇩🇪 Germany (DE)</option>
+            <option value="AT">🇦🇹 Austria (AT)</option>
+            <option value="BE">🇧🇪 Belgium (BE)</option>
+            <option value="BG">🇧🇬 Bulgaria (BG)</option>
+            <option value="HR">🇭🇷 Croatia (HR)</option>
+            <option value="CY">🇨🇾 Cyprus (CY)</option>
+            <option value="CZ">🇨🇿 Czechia (CZ)</option>
+            <option value="DK">🇩🇰 Denmark (DK)</option>
+            <option value="EE">🇪🇪 Estonia (EE)</option>
+            <option value="FI">🇫🇮 Finland (FI)</option>
+            <option value="FR">🇫🇷 France (FR)</option>
+            <option value="DE" selected>🇩🇪 Germany (DE)</option>
+            <option value="EL">🇬🇷 Greece (EL)</option>
+            <option value="HU">🇭🇺 Hungary (HU)</option>
             <option value="IE">🇮🇪 Ireland (IE)</option>
             <option value="IT">🇮🇹 Italy (IT)</option>
+            <option value="LV">🇱🇻 Latvia (LV)</option>
+            <option value="LT">🇱🇹 Lithuania (LT)</option>
+            <option value="LU">🇱🇺 Luxembourg (LU)</option>
+            <option value="MT">🇲🇹 Malta (MT)</option>
             <option value="NL">🇳🇱 Netherlands (NL)</option>
+            <option value="PL">🇵🇱 Poland (PL)</option>
+            <option value="PT">🇵🇹 Portugal (PT)</option>
+            <option value="RO">🇷🇴 Romania (RO)</option>
+            <option value="SK">🇸🇰 Slovakia (SK)</option>
+            <option value="SI">🇸🇮 Slovenia (SI)</option>
+            <option value="ES">🇪🇸 Spain (ES)</option>
+            <option value="SE">🇸🇪 Sweden (SE)</option>
           </optgroup>
           <optgroup label="Non-EU (format check only)">
             <option value="GB">🇬🇧 United Kingdom (GB)</option>
@@ -268,16 +292,39 @@
   </div>
 
   <div class="format-guide">
-    <div class="format-title">VAT number formats</div>
-    <table class="format-table">
+    <div class="format-title">VAT number formats for all 27 EU countries and more</div>
+    <div style="overflow-x:auto"><table class="format-table">
       <thead>
         <tr><th>Country</th><th>Tax name</th><th>Format</th><th>Example</th><th>Live check</th></tr>
       </thead>
       <tbody>
+        <tr><td>🇦🇹 Austria</td><td>UID</td><td><span class="format-code">AT</span> + U + 8 digits</td><td><span class="format-code">ATU12345678</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇧🇪 Belgium</td><td>BTW / TVA</td><td><span class="format-code">BE</span> + 10 digits</td><td><span class="format-code">BE0123456789</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇧🇬 Bulgaria</td><td>DDS</td><td><span class="format-code">BG</span> + 9–10 digits</td><td><span class="format-code">BG123456789</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇭🇷 Croatia</td><td>PDV ID</td><td><span class="format-code">HR</span> + 11 digits</td><td><span class="format-code">HR12345678901</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇨🇾 Cyprus</td><td>FPA</td><td><span class="format-code">CY</span> + 8 digits + letter</td><td><span class="format-code">CY12345678X</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇨🇿 Czechia</td><td>DIČ</td><td><span class="format-code">CZ</span> + 8–10 digits</td><td><span class="format-code">CZ12345678</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇩🇰 Denmark</td><td>CVR / SE</td><td><span class="format-code">DK</span> + 8 digits</td><td><span class="format-code">DK12345678</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇪🇪 Estonia</td><td>KMKR</td><td><span class="format-code">EE</span> + 9 digits</td><td><span class="format-code">EE123456789</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇫🇮 Finland</td><td>ALV</td><td><span class="format-code">FI</span> + 8 digits</td><td><span class="format-code">FI12345678</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇫🇷 France</td><td>TVA</td><td><span class="format-code">FR</span> + 2 characters + 9 digits</td><td><span class="format-code">FRXX123456789</span></td><td>✅ VIES</td></tr>
         <tr><td>🇩🇪 Germany</td><td>USt-IdNr.</td><td><span class="format-code">DE</span> + 9 digits</td><td><span class="format-code">DE123456789</span></td><td>✅ VIES</td></tr>
-        <tr><td>🇮🇪 Ireland</td><td>VAT No.</td><td><span class="format-code">IE</span> + 8–9 chars</td><td><span class="format-code">IE1234567T</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇬🇷 Greece</td><td>AFM</td><td><span class="format-code">EL</span> + 9 digits</td><td><span class="format-code">EL123456789</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇭🇺 Hungary</td><td>ANUM</td><td><span class="format-code">HU</span> + 8 digits</td><td><span class="format-code">HU12345678</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇮🇪 Ireland</td><td>VAT No.</td><td><span class="format-code">IE</span> + 8–9 characters</td><td><span class="format-code">IE1234567T</span></td><td>✅ VIES</td></tr>
         <tr><td>🇮🇹 Italy</td><td>Partita IVA</td><td><span class="format-code">IT</span> + 11 digits</td><td><span class="format-code">IT12345678901</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇱🇻 Latvia</td><td>PVN</td><td><span class="format-code">LV</span> + 11 digits</td><td><span class="format-code">LV12345678901</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇱🇹 Lithuania</td><td>PVM</td><td><span class="format-code">LT</span> + 9 or 12 digits</td><td><span class="format-code">LT123456789</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇱🇺 Luxembourg</td><td>TVA</td><td><span class="format-code">LU</span> + 8 digits</td><td><span class="format-code">LU12345678</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇲🇹 Malta</td><td>VAT No.</td><td><span class="format-code">MT</span> + 8 digits</td><td><span class="format-code">MT12345678</span></td><td>✅ VIES</td></tr>
         <tr><td>🇳🇱 Netherlands</td><td>BTW-nr.</td><td><span class="format-code">NL</span> + 9 digits + B + 2 digits</td><td><span class="format-code">NL123456789B01</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇵🇱 Poland</td><td>NIP</td><td><span class="format-code">PL</span> + 10 digits</td><td><span class="format-code">PL1234567890</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇵🇹 Portugal</td><td>NIF</td><td><span class="format-code">PT</span> + 9 digits</td><td><span class="format-code">PT123456789</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇷🇴 Romania</td><td>CIF</td><td><span class="format-code">RO</span> + 2–10 digits</td><td><span class="format-code">RO12345678</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇸🇰 Slovakia</td><td>IČ DPH</td><td><span class="format-code">SK</span> + 10 digits</td><td><span class="format-code">SK1234567890</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇸🇮 Slovenia</td><td>DDV</td><td><span class="format-code">SI</span> + 8 digits</td><td><span class="format-code">SI12345678</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇪🇸 Spain</td><td>NIF-IVA</td><td><span class="format-code">ES</span> + 9 characters</td><td><span class="format-code">ESX1234567X</span></td><td>✅ VIES</td></tr>
+        <tr><td>🇸🇪 Sweden</td><td>Moms</td><td><span class="format-code">SE</span> + 12 digits</td><td><span class="format-code">SE123456789001</span></td><td>✅ VIES</td></tr>
         <tr><td>🇬🇧 United Kingdom</td><td>VAT No.</td><td><span class="format-code">GB</span> + 9 digits</td><td><span class="format-code">GB123456789</span></td><td>Format only</td></tr>
         <tr><td>🇦🇺 Australia</td><td>ABN</td><td>11 digits</td><td><span class="format-code">51824753556</span></td><td>Format only</td></tr>
         <tr><td>🇨🇦 Canada</td><td>BN (RT)</td><td>9 digits + RT + 4 digits</td><td><span class="format-code">123456789RT0001</span></td><td>Format only</td></tr>
@@ -285,7 +332,7 @@
         <tr><td>🇳🇿 New Zealand</td><td>GST No.</td><td>8–9 digits</td><td><span class="format-code">123456789</span></td><td>Format only</td></tr>
         <tr><td>🇿🇦 South Africa</td><td>VAT No.</td><td>10 digits, starts with 4</td><td><span class="format-code">4123456789</span></td><td>Format only</td></tr>
       </tbody>
-    </table>
+    </table></div>
   </div>
 </div>
 
@@ -295,13 +342,36 @@
 </footer>
 
 <script>
-const EU_COUNTRIES = ['DE', 'IE', 'IT', 'NL'];
+const EU_COUNTRIES = ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'EL', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE'];
 
 const FORMATS = {
-  DE: { prefix: 'DE', hint: 'Format: DE + 9 digits',               regex: /^DE\d{9}$/i,                   strip: true },
-  IE: { prefix: 'IE', hint: 'Format: IE + 8–9 alphanumeric chars', regex: /^IE\d{7}[A-Z]{1,2}$/i,         strip: true },
-  IT: { prefix: 'IT', hint: 'Format: IT + 11 digits (Partita IVA)',regex: /^IT\d{11}$/i,                  strip: true },
-  NL: { prefix: 'NL', hint: 'Format: NL + 9 digits + B + 2 digits',regex: /^NL\d{9}B\d{2}$/i,             strip: true },
+  AT: { prefix: 'AT', hint: 'Format: AT + U + 8 digits', regex: /^ATU\d{8}$/i, strip: true },
+  BE: { prefix: 'BE', hint: 'Format: BE + 10 digits', regex: /^BE[01]\d{9}$/i, strip: true },
+  BG: { prefix: 'BG', hint: 'Format: BG + 9–10 digits', regex: /^BG\d{9,10}$/i, strip: true },
+  HR: { prefix: 'HR', hint: 'Format: HR + 11 digits', regex: /^HR\d{11}$/i, strip: true },
+  CY: { prefix: 'CY', hint: 'Format: CY + 8 digits + letter', regex: /^CY\d{8}[A-Z]$/i, strip: true },
+  CZ: { prefix: 'CZ', hint: 'Format: CZ + 8–10 digits', regex: /^CZ\d{8,10}$/i, strip: true },
+  DK: { prefix: 'DK', hint: 'Format: DK + 8 digits', regex: /^DK\d{8}$/i, strip: true },
+  EE: { prefix: 'EE', hint: 'Format: EE + 9 digits', regex: /^EE\d{9}$/i, strip: true },
+  FI: { prefix: 'FI', hint: 'Format: FI + 8 digits', regex: /^FI\d{8}$/i, strip: true },
+  FR: { prefix: 'FR', hint: 'Format: FR + 2 characters + 9 digits', regex: /^FR[A-HJ-NP-Z0-9]{2}\d{9}$/i, strip: true },
+  DE: { prefix: 'DE', hint: 'Format: DE + 9 digits', regex: /^DE\d{9}$/i, strip: true },
+  EL: { prefix: 'EL', hint: 'Format: EL + 9 digits', regex: /^EL\d{9}$/i, strip: true },
+  HU: { prefix: 'HU', hint: 'Format: HU + 8 digits', regex: /^HU\d{8}$/i, strip: true },
+  IE: { prefix: 'IE', hint: 'Format: IE + 8–9 characters', regex: /^IE(\d{7}[A-Z]{1,2}|\d[A-Z]\d{5}[A-Z])$/i, strip: true },
+  IT: { prefix: 'IT', hint: 'Format: IT + 11 digits', regex: /^IT\d{11}$/i, strip: true },
+  LV: { prefix: 'LV', hint: 'Format: LV + 11 digits', regex: /^LV\d{11}$/i, strip: true },
+  LT: { prefix: 'LT', hint: 'Format: LT + 9 or 12 digits', regex: /^LT(\d{9}|\d{12})$/i, strip: true },
+  LU: { prefix: 'LU', hint: 'Format: LU + 8 digits', regex: /^LU\d{8}$/i, strip: true },
+  MT: { prefix: 'MT', hint: 'Format: MT + 8 digits', regex: /^MT\d{8}$/i, strip: true },
+  NL: { prefix: 'NL', hint: 'Format: NL + 9 digits + B + 2 digits', regex: /^NL\d{9}B\d{2}$/i, strip: true },
+  PL: { prefix: 'PL', hint: 'Format: PL + 10 digits', regex: /^PL\d{10}$/i, strip: true },
+  PT: { prefix: 'PT', hint: 'Format: PT + 9 digits', regex: /^PT\d{9}$/i, strip: true },
+  RO: { prefix: 'RO', hint: 'Format: RO + 2–10 digits', regex: /^RO\d{2,10}$/i, strip: true },
+  SK: { prefix: 'SK', hint: 'Format: SK + 10 digits', regex: /^SK\d{10}$/i, strip: true },
+  SI: { prefix: 'SI', hint: 'Format: SI + 8 digits', regex: /^SI\d{8}$/i, strip: true },
+  ES: { prefix: 'ES', hint: 'Format: ES + 9 characters', regex: /^ES[A-Z0-9]\d{7}[A-Z0-9]$/i, strip: true },
+  SE: { prefix: 'SE', hint: 'Format: SE + 12 digits', regex: /^SE\d{12}$/i, strip: true },
   GB: { prefix: 'GB', hint: 'Format: GB + 9 digits',               regex: /^(GB)?\d{9}$/i,                strip: false },
   AU: { prefix: '',   hint: 'Format: 11 digits (ABN)',              regex: /^\d{11}$/,                     strip: false },
   CA: { prefix: '',   hint: 'Format: 9 digits + RT + 4 digits (BN)',regex: /^\d{9}RT\d{4}$/i,              strip: false },
@@ -334,7 +404,7 @@ function onInput() {
 function getFullNumber() {
   const code = document.getElementById('v-country').value;
   const fmt = FORMATS[code];
-  const raw = document.getElementById('v-number').value.trim().toUpperCase().replace(/\s/g, '');
+  const raw = document.getElementById('v-number').value.trim().toUpperCase().replace(EU_COUNTRIES.includes(code) ? /[\s.\-]/g : /\s/g, '');
   return fmt.strip ? code + raw : raw;
 }
 
