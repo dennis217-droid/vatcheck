@@ -1104,7 +1104,7 @@ const FALLBACK = {
   UK: {
     name: "United Kingdom", taxName: "VAT", currency: "GBP", symbol: "£",
     threshold: 90000, rate: 20, reducedRate: 5, zeroRate: true,
-    filing: "Quarterly", registrationDeadline: "Within 30 days of exceeding threshold",
+    filing: "Quarterly", registrationDeadline: "Within 30 days of the end of the month you exceed it",
     govLink: "https://www.gov.uk/vat-registration",
     source: "HMRC gov.uk", verified: "June 2026",
     digitalServicesNote: "Selling digital services to EU consumers? You may need to register via the EU OSS scheme regardless of your UK revenue.",
@@ -1160,10 +1160,10 @@ const FALLBACK = {
   IN: {
     name: "India", taxName: "GST", currency: "INR", symbol: "₹",
     threshold: 2000000, rate: 18, reducedRate: 5, zeroRate: false,
-    filing: "Monthly (GSTR-3B)", registrationDeadline: "Before starting business (most cases)",
+    filing: "Monthly (GSTR-3B)", registrationDeadline: "Within 30 days of becoming liable",
     govLink: "https://www.gst.gov.in/",
     source: "GST Council gst.gov.in", verified: "December 2026",
-    digitalServicesNote: "This checker uses the ₹20 lakh services threshold. If you supply only goods, most states allow ₹40 lakh. E-commerce and digital service providers face different rules. Inter-state supplies can be taxable from the first rupee — check with a GST practitioner.",
+    digitalServicesNote: "This checker uses the ₹20 lakh services threshold. If you supply only goods, most states allow ₹40 lakh. E-commerce and digital service providers face different rules. Inter-state sales of goods generally require registration from the first rupee; inter-state services do not until you cross the threshold.",
     filingRule: {
       type: 'below-turnover-optional', threshold: 50000000,
       note: 'Quarterly filing (QRMP scheme) is optional if turnover stays under ₹5 crore — tax is still paid monthly, but GSTR-3B is filed quarterly.',
@@ -1188,7 +1188,7 @@ const FALLBACK = {
   ZA: {
     name: "South Africa", taxName: "VAT", currency: "ZAR", symbol: "R",
     threshold: 2300000, rate: 15, reducedRate: null, zeroRate: true,
-    filing: "Every 2 months", registrationDeadline: "Within 21 days of exceeding threshold",
+    filing: "Every 2 months", registrationDeadline: "Within 21 business days of exceeding threshold",
     govLink: "https://www.sars.gov.za/types-of-tax/value-added-tax/",
     source: "SARS sars.gov.za", verified: "December 2026",
     digitalServicesNote: "Foreign suppliers of digital services to South African consumers must register for VAT once those supplies exceed R2,300,000 in 12 months.",

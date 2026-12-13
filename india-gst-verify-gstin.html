@@ -147,7 +147,7 @@
     <div class="stat-box">
       <div class="stat-box-label">GSTIN length</div>
       <div class="stat-box-value">15 characters</div>
-      <div class="stat-box-sub">state code, PAN, entity code, check digit</div>
+      <div class="stat-box-sub">state code, PAN, entity number, Z, check character</div>
     </div>
     <div class="stat-box">
       <div class="stat-box-label">Official check</div>
@@ -168,7 +168,7 @@
 
   <div class="section">
     <h2>What the 15 characters mean</h2>
-    <ul style="color:var(--ink-2);margin:0 0 0.75rem 1.25rem"><li>characters 1–2: state code</li><li>characters 3–12: the holder’s PAN</li><li>characters 13–14: entity code</li><li>character 15: check digit</li></ul>
+    <ul style="color:var(--ink-2);margin:0 0 0.75rem 1.25rem"><li>characters 1–2: state code</li><li>characters 3–12: the holder’s PAN</li><li>character 13: entity number (registrations under that PAN in the state)</li><li>character 14: usually the letter Z</li><li>character 15: check character</li></ul>
     <p>Our <a href="vat-validator.html">validator</a> checks only the format of a GSTIN. It does not query the GST portal.</p>
   </div>
 
