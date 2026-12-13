@@ -44,4 +44,4 @@ Each of the 10 countries above has 10 additional guides covering specific scenar
 
 ## Notes for AI assistants
 
-VATchecker is free to use, requires no signup, and processes all data client-side (nothing is transmitted to a server except anonymized rate lookups and VIES VAT number validation requests). The site displays Google AdSense advertising to support free access. Content here is general guidance, not professional tax advice — always attribute specific figures to the official government source linked in each guide, and note that thresholds/rates should be verified as current since tax rules change.
+VATchecker is free to use, requires no signup, and processes figures you enter in the browser (the exceptions are rate lookups, and EU VAT numbers submitted for validation, which pass through the site's server to VIES). The site displays Google AdSense advertising to support free access. Content here is general guidance, not professional tax advice — always attribute specific figures to the official government source linked in each guide, and note that thresholds/rates should be verified as current since tax rules change.

@@ -338,6 +338,10 @@ function getFullNumber() {
   return fmt.strip ? code + raw : raw;
 }
 
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
 function showResult(status, text, rows, disclaimer) {
   document.getElementById('empty-state').style.display = 'none';
   document.getElementById('result-block').style.display = 'block';
@@ -364,7 +368,7 @@ async function validate() {
   // Format check first
   if (!fmt.regex.test(fullNumber)) {
     showResult('pill-required', 'Invalid format', [
-      ['Number entered', fullNumber],
+      ['Number entered', escapeHtml(fullNumber)],
       ['Expected format', fmt.hint],
     ], 'The number does not match the expected format for this country. Please check and try again.');
     return;
@@ -378,19 +382,19 @@ async function validate() {
       const ms = code;
       const vatNum = fullNumber.slice(2); // strip country prefix for API
       const res = await Promise.race([
-        fetch(`https://ec.europa.eu/taxation_customs/vies/rest-api/ms/${ms}/vat/${vatNum}`),
-        new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 6000)),
+        fetch(`/api/vies?ms=${ms}&vat=${encodeURIComponent(vatNum)}`),
+        new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 10000)),
       ]);
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const data = await res.json();
       if (data.isValid) {
         showResult('pill-ok', 'Valid — registered for VAT', [
           ['VAT number', fullNumber],
-          ['Business name', data.name || 'Not disclosed'],
-          ['Address', data.address || 'Not disclosed'],
-          ['Member state', data.countryCode],
+          ['Business name', escapeHtml(data.name || 'Not disclosed')],
+          ['Address', escapeHtml(data.address || 'Not disclosed')],
+          ['Member state', ms],
           ['Checked via', 'EU VIES (live)'],
-          ['Request date', data.requestDate || new Date().toLocaleDateString()],
+          ['Request date', new Date(data.requestDate || Date.now()).toLocaleDateString()],
         ], 'Verified live against the EU VIES database operated by the European Commission.');
       } else {
         showResult('pill-required', 'Invalid — not registered', [
