@@ -792,7 +792,7 @@
       "name": "What happens if I don't register for VAT when I should?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Failing to register for VAT when required can result in penalties, interest charges, and back-payment of VAT owed from the date you should have registered. Tax authorities can assess up to 4 years of back VAT in most countries."
+        "text": "Failing to register for VAT when required can result in penalties, interest charges, and back-payment of VAT owed from the date you should have registered. How far back a tax authority can go varies by country and can be much longer than four years if you never registered: in the UK, HMRC can assess up to 20 years for failure to register."
       }
     },
     {
@@ -992,7 +992,7 @@
 
         <div class="data-bar" id="data-source-bar">
           <div class="static-dot" id="source-dot"></div>
-          <span id="source-text">Rates verified June 2026 from official government sources</span>
+          <span id="source-text">Rates verified December 2026 from official government sources</span>
         </div>
 
         <div class="result-ctas" style="grid-template-columns:1fr 1fr 1fr">
@@ -1088,13 +1088,13 @@
   <a href="uk-vat-guide.html">UK VAT</a> · <a href="australia-gst-guide.html">Australia GST</a> · <a href="canada-gst-guide.html">Canada GST</a> · <a href="germany-vat-guide.html">Germany VAT</a> · <a href="ireland-vat-guide.html">Ireland VAT</a> · <a href="india-gst-guide.html">India GST</a> · <a href="italy-vat-guide.html">Italy VAT</a> · <a href="netherlands-vat-guide.html">Netherlands VAT</a> · <a href="new-zealand-gst-guide.html">New Zealand GST</a> · <a href="south-africa-vat-guide.html">South Africa VAT</a>
 </div>
 <footer>
-  <span>© 2026 VATchecker — free tools for small businesses. Rates updated July 2026.</span>
+  <span>© 2026 VATchecker — free tools for small businesses. Rates updated December 2026.</span>
   <span><a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="disclaimer.html">Disclaimer</a></span>
 </footer>
 
 <script>
 /* ─── HARDCODED FALLBACK DATA ───────────────────────────────────────────────
-   Source: official government websites, verified June 2026.
+   Source: official government websites, verified December 2026.
    Update once a year or after major budget announcements.
    Fields: threshold (local currency), rate (%), reducedRate (% or null),
            filing frequency, registration deadline, official gov URL,
@@ -1106,7 +1106,7 @@ const FALLBACK = {
     threshold: 90000, rate: 20, reducedRate: 5, zeroRate: true,
     filing: "Quarterly", registrationDeadline: "Within 30 days of the end of the month you exceed it",
     govLink: "https://www.gov.uk/vat-registration",
-    source: "HMRC gov.uk", verified: "June 2026",
+    source: "HMRC gov.uk", verified: "December 2026",
     digitalServicesNote: "Selling digital services to EU consumers? You may need to register via the EU OSS scheme regardless of your UK revenue.",
   },
   AU: {
@@ -1134,7 +1134,7 @@ const FALLBACK = {
     threshold: 60000, rate: 15, reducedRate: null, zeroRate: false,
     filing: "Every 2 months", registrationDeadline: "Within 21 days of exceeding threshold",
     govLink: "https://www.ird.govt.nz/gst/registering-for-gst",
-    source: "IRD ird.govt.nz", verified: "June 2026",
+    source: "IRD ird.govt.nz", verified: "December 2026",
     digitalServicesNote: "Overseas businesses supplying digital services to NZ consumers must register for GST once annual NZ sales exceed NZ$60,000.",
   },
   DE: {

@@ -4,7 +4,7 @@
 
 VATchecker helps small business owners and freelancers determine whether they need to register for VAT (Value Added Tax) or GST (Goods and Services Tax), generate compliant invoices, validate VAT numbers, and track filing deadlines — across 10 countries: United Kingdom, Australia, Canada, Germany, Ireland, India, Italy, Netherlands, New Zealand, and South Africa.
 
-Rates and thresholds are sourced from official government tax authorities (HMRC, ATO, CRA, BZSt, Revenue.ie, GST portal, Agenzia delle Entrate, Belastingdienst, IRD, SARS) and verified periodically as of June 2026. Tax rules change frequently — always verify with the official source or a qualified accountant before making decisions based on this site.
+Rates and thresholds are sourced from official government tax authorities (HMRC, ATO, CRA, BZSt, Revenue.ie, GST portal, Agenzia delle Entrate, Belastingdienst, IRD, SARS) and verified periodically as of December 2026. Tax rules change frequently — always verify with the official source or a qualified accountant before making decisions based on this site.
 
 ## Core tools
 

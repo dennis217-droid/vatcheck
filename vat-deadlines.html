@@ -415,7 +415,7 @@
       <div id="upcoming-list"></div>
 
       <div class="disclaimer">
-        <strong>Estimate only.</strong> Due dates are calculated from standard national filing rules and your period end date — they don't account for staggered registration periods, state or provincial holidays, or category-specific rules. Irish filers who file and pay through ROS have until the 23rd, and South African manual filers must pay by the 25th. Always confirm your exact due date on your tax authority's online portal.
+        <strong>Estimate only.</strong> Due dates are calculated from standard national filing rules and your period end date — they don't account for staggered registration periods, state or provincial holidays, or category-specific rules. Irish filers who file and pay through ROS have until the 23rd, and South African manual filers must pay by the 25th. Canadian sole proprietors who file annually with a 31 December year end have until 15 June to file, but must pay by 30 April. Always confirm your exact due date on your tax authority's online portal.
       </div>
     </div>
   </div>
@@ -575,15 +575,15 @@ const PUBLIC_HOLIDAYS = {
   ],
   IN: [
     '2026-01-26', '2026-03-25', '2026-04-10', '2026-04-14', '2026-05-01', '2026-08-15', '2026-10-02', '2026-10-25', '2026-12-25',
-    '2027-01-26', '2027-03-11', '2027-04-02', '2027-04-21', '2027-05-01', '2027-08-15', '2027-10-02', '2027-11-08', '2027-12-25',
+    '2027-01-26', '2027-03-10', '2027-03-23', '2027-03-26', '2027-04-15', '2027-04-19', '2027-05-17', '2027-05-20', '2027-06-16', '2027-08-15', '2027-08-25', '2027-10-02', '2027-10-09', '2027-10-29', '2027-11-14', '2027-12-25',
   ],
   IT: [
-    '2026-01-01', '2026-01-06', '2026-04-06', '2026-04-25', '2026-05-01', '2026-06-02', '2026-08-15', '2026-11-01', '2026-12-08', '2026-12-25', '2026-12-26',
-    '2027-01-01', '2027-01-06', '2027-03-29', '2027-04-25', '2027-05-01', '2027-06-02', '2027-08-15', '2027-11-01', '2027-12-08', '2027-12-25', '2027-12-26',
+    '2026-01-01', '2026-01-06', '2026-04-06', '2026-04-25', '2026-05-01', '2026-06-02', '2026-08-15', '2026-10-04', '2026-11-01', '2026-12-08', '2026-12-25', '2026-12-26',
+    '2027-01-01', '2027-01-06', '2027-03-29', '2027-04-25', '2027-05-01', '2027-06-02', '2027-08-15', '2027-10-04', '2027-11-01', '2027-12-08', '2027-12-25', '2027-12-26',
   ],
   NL: [
-    '2026-01-01', '2026-04-10', '2026-04-13', '2026-05-05', '2026-05-14', '2026-05-24', '2026-12-25', '2026-12-26',
-    '2027-01-01', '2027-04-02', '2027-04-05', '2027-05-05', '2027-05-13', '2027-05-23', '2027-12-25', '2027-12-26',
+    '2026-01-01', '2026-04-03', '2026-04-06', '2026-04-27', '2026-05-05', '2026-05-14', '2026-05-25', '2026-12-25', '2026-12-26',
+    '2027-01-01', '2027-03-26', '2027-03-29', '2027-04-27', '2027-05-05', '2027-05-06', '2027-05-17', '2027-12-25', '2027-12-26',
   ],
   NZ: [
     '2026-01-01', '2026-01-02', '2026-02-06', '2026-04-03', '2026-04-06', '2026-04-27', '2026-06-01', '2026-07-10', '2026-10-26', '2026-12-25', '2026-12-28',
@@ -666,12 +666,14 @@ const COUNTRY_RULES = {
     defaultFreq: 'monthly',
     // Monthly liquidazione IVA: due 16th of the following month.
     // Quarterly liquidazione (smaller taxpayers): due 16th of the second
-    // month following the quarter, plus a 1% interest surcharge — not
-    // modelled here. Annual return (Dichiarazione IVA): due 30 April.
+    // month following the quarter, plus a 1% interest surcharge (not
+    // modelled here). The 4th quarter is settled with the annual balance
+    // by 16 March. August deadlines move to the 20th. Annual return (Dichiarazione IVA): due 30 April.
     lag: (d, freq) => {
       if (freq === 'annual') return new Date(d.getFullYear() + 1, 3, 30);
+      if (freq === 'quarterly' && d.getMonth() === 11) return new Date(d.getFullYear() + 1, 2, 16);
       d = addMonths(d, freq === 'quarterly' ? 2 : 1);
-      d.setDate(16);
+      d.setDate(d.getMonth() === 7 ? 20 : 16);
       return d;
     },
   },
