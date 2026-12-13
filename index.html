@@ -784,7 +784,7 @@
       "name": "Do I need to register for VAT?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You need to register for VAT once your taxable turnover exceeds your country's registration threshold. In the UK this is £90,000, in Australia A$75,000, in Canada CA$30,000, and in Germany €22,000. Use our free VAT checker to find out your specific situation."
+        "text": "You need to register for VAT once your taxable turnover exceeds your country's registration threshold. In the UK this is £90,000, in Australia A$75,000, in Canada CA$30,000, and in Germany €25,000. Use our free VAT checker to find out your specific situation."
       }
     },
     {
@@ -1126,7 +1126,7 @@ const FALLBACK = {
     threshold: 30000, rate: 5, reducedRate: null, zeroRate: false,
     filing: "Annual or quarterly", registrationDeadline: "Within 29 days of exceeding threshold",
     govLink: "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses.html",
-    source: "CRA canada.ca", verified: "June 2026",
+    source: "CRA canada.ca", verified: "December 2026",
     digitalServicesNote: "HST rates vary by province (up to 15%). Customers in Ontario, Nova Scotia, and other HST provinces trigger higher effective rates.",
   },
   NZ: {
@@ -1139,10 +1139,10 @@ const FALLBACK = {
   },
   DE: {
     name: "Germany", taxName: "MwSt (VAT)", currency: "EUR", symbol: "€",
-    threshold: 22000, rate: 19, reducedRate: 7, zeroRate: false,
+    threshold: 25000, rate: 19, reducedRate: 7, zeroRate: false,
     filing: "Monthly or quarterly", registrationDeadline: "Before making first taxable supply",
     govLink: "https://www.bzst.de/EN/Businesses/VAT/vat_node.html",
-    source: "BZSt bzst.de", verified: "June 2026",
+    source: "BZSt bzst.de", verified: "December 2026",
     digitalServicesNote: "Selling digital services to EU consumers in other countries? You must charge that country's VAT rate. Simplify using the EU OSS scheme.",
     filingRule: {
       type: 'above-vat-payable', threshold: 9000, triggeredLabel: 'Monthly (est.)',
@@ -1151,19 +1151,19 @@ const FALLBACK = {
   },
   IE: {
     name: "Ireland", taxName: "VAT", currency: "EUR", symbol: "€",
-    threshold: 40000, rate: 23, reducedRate: 13.5, zeroRate: true,
+    threshold: 42500, rate: 23, reducedRate: 13.5, zeroRate: true,
     filing: "Bi-monthly", registrationDeadline: "Within 30 days of exceeding threshold",
     govLink: "https://www.revenue.ie/en/vat/registering-for-vat/index.aspx",
-    source: "Revenue revenue.ie", verified: "June 2026",
+    source: "Revenue revenue.ie", verified: "December 2026",
     digitalServicesNote: "Ireland uses the EU OSS scheme. Register once in Ireland to handle VAT on digital services sold across all EU countries.",
   },
   IN: {
     name: "India", taxName: "GST", currency: "INR", symbol: "₹",
-    threshold: 2000000, rate: 18, reducedRate: 12, zeroRate: false,
+    threshold: 2000000, rate: 18, reducedRate: 5, zeroRate: false,
     filing: "Monthly (GSTR-3B)", registrationDeadline: "Before starting business (most cases)",
     govLink: "https://www.gst.gov.in/",
-    source: "GST Council gst.gov.in", verified: "June 2026",
-    digitalServicesNote: "E-commerce and digital service providers face different rules. Inter-state supplies can be taxable from the first rupee — check with a GST practitioner.",
+    source: "GST Council gst.gov.in", verified: "December 2026",
+    digitalServicesNote: "This checker uses the ₹20 lakh services threshold. If you supply only goods, most states allow ₹40 lakh. E-commerce and digital service providers face different rules. Inter-state supplies can be taxable from the first rupee — check with a GST practitioner.",
     filingRule: {
       type: 'below-turnover-optional', threshold: 50000000,
       note: 'Quarterly filing (QRMP scheme) is optional if turnover stays under ₹5 crore — tax is still paid monthly, but GSTR-3B is filed quarterly.',
@@ -1182,7 +1182,7 @@ const FALLBACK = {
     threshold: 0, rate: 21, reducedRate: 9, zeroRate: true,
     filing: "Quarterly", registrationDeadline: "Before making first taxable supply",
     govLink: "https://www.belastingdienst.nl/wps/wcm/connect/en/businesses-and-self-employed/businesses-and-self-employed",
-    source: "Belastingdienst belastingdienst.nl", verified: "June 2026",
+    source: "Belastingdienst belastingdienst.nl", verified: "December 2026",
     digitalServicesNote: "No threshold in the Netherlands — all businesses making taxable supplies must register from day one.",
   },
   ZA: {
@@ -1270,7 +1270,7 @@ const AFFILIATE_COPY = {
   AU: { name: 'Xero',       url: 'https://www.xero.com/au/',         copy: 'Tracks GST against your A$75,000 threshold, generates BAS returns, and syncs with the ATO.' },
   CA: { name: 'FreshBooks', url: 'https://www.freshbooks.com',       copy: 'Tracks GST/HST against your C$30,000 threshold and generates your CRA returns automatically.' },
   DE: { name: 'Lexoffice',  url: 'https://www.lexoffice.de',         copy: 'Verwaltet Ihre Umsatzsteuer automatisch und erstellt Voranmeldungen für das Finanzamt.' },
-  IE: { name: 'FreshBooks', url: 'https://www.freshbooks.com',       copy: 'Tracks VAT against your €40,000 threshold and prepares returns for Revenue.ie.' },
+  IE: { name: 'FreshBooks', url: 'https://www.freshbooks.com',       copy: 'Tracks VAT against your €42,500 threshold and prepares returns for Revenue.ie.' },
   IN: { name: 'Zoho Books', url: 'https://www.zoho.com/books/',      copy: 'Tracks GST thresholds, files GSTR-3B, and syncs with the GST portal automatically.' },
   IT: { name: 'Fatture in Cloud', url: 'https://www.fattureincloud.it', copy: 'Gestisce la fatturazione elettronica tramite SdI e la liquidazione IVA automaticamente.' },
   NL: { name: 'Moneybird',  url: 'https://www.moneybird.nl',         copy: 'Beheert uw BTW automatisch en dient aangiften in bij de Belastingdienst.' },

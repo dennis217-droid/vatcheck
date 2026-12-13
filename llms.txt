@@ -22,9 +22,9 @@ Each guide states the exact registration threshold, standard rate, and filing de
 - [UK VAT Registration Guide](https://vatchecker.org/uk-vat-guide.html): £90,000 threshold, 20% standard rate.
 - [Australia GST Registration Guide](https://vatchecker.org/australia-gst-guide.html): A$75,000 threshold, 10% standard rate.
 - [Canada GST/HST Registration Guide](https://vatchecker.org/canada-gst-guide.html): CA$30,000 threshold, 5% federal GST rate (higher combined HST in participating provinces).
-- [Germany VAT Registration Guide](https://vatchecker.org/germany-vat-guide.html): €22,000 Kleinunternehmer threshold, 19% standard rate.
-- [Ireland VAT Registration Guide](https://vatchecker.org/ireland-vat-guide.html): €40,000 (services) / €80,000 (goods) threshold, 23% standard rate.
-- [India GST Registration Guide](https://vatchecker.org/india-gst-guide.html): ₹20 lakh threshold, 18% standard rate.
+- [Germany VAT Registration Guide](https://vatchecker.org/germany-vat-guide.html): €25,000 previous-year Kleinunternehmer threshold (€100,000 current-year limit), 19% standard rate.
+- [Ireland VAT Registration Guide](https://vatchecker.org/ireland-vat-guide.html): €42,500 (services) / €85,000 (goods) threshold, 23% standard rate.
+- [India GST Registration Guide](https://vatchecker.org/india-gst-guide.html): ₹20 lakh threshold for services (₹40 lakh for goods only in most states), 18% standard rate.
 - [Italy VAT Registration Guide](https://vatchecker.org/italy-vat-guide.html): €85,000 regime forfettario threshold, 22% standard rate.
 - [Netherlands VAT (BTW) Registration Guide](https://vatchecker.org/netherlands-vat-guide.html): No minimum threshold (KOR exemption below €20,000), 21% standard rate.
 - [New Zealand GST Registration Guide](https://vatchecker.org/new-zealand-gst-guide.html): NZ$60,000 threshold, 15% standard rate.
