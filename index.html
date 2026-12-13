@@ -1187,11 +1187,11 @@ const FALLBACK = {
   },
   ZA: {
     name: "South Africa", taxName: "VAT", currency: "ZAR", symbol: "R",
-    threshold: 1000000, rate: 15, reducedRate: null, zeroRate: true,
+    threshold: 2300000, rate: 15, reducedRate: null, zeroRate: true,
     filing: "Every 2 months", registrationDeadline: "Within 21 days of exceeding threshold",
     govLink: "https://www.sars.gov.za/types-of-tax/value-added-tax/",
-    source: "SARS sars.gov.za", verified: "June 2026",
-    digitalServicesNote: "Foreign suppliers of digital services to South African consumers must register for VAT with no threshold exemption.",
+    source: "SARS sars.gov.za", verified: "December 2026",
+    digitalServicesNote: "Foreign suppliers of digital services to South African consumers must register for VAT once those supplies exceed R2,300,000 in 12 months.",
     filingRule: {
       type: 'above-turnover', threshold: 30000000, triggeredLabel: 'Monthly (Category C)',
       note: 'Monthly filing (Category C) becomes compulsory once taxable turnover reaches R30 million.',
@@ -1275,7 +1275,7 @@ const AFFILIATE_COPY = {
   IT: { name: 'Fatture in Cloud', url: 'https://www.fattureincloud.it', copy: 'Gestisce la fatturazione elettronica tramite SdI e la liquidazione IVA automaticamente.' },
   NL: { name: 'Moneybird',  url: 'https://www.moneybird.nl',         copy: 'Beheert uw BTW automatisch en dient aangiften in bij de Belastingdienst.' },
   NZ: { name: 'Xero',       url: 'https://www.xero.com/nz/',         copy: 'Tracks GST against your NZ$60,000 threshold, generates returns, and syncs with IRD.' },
-  ZA: { name: 'Sage',       url: 'https://www.sage.com/en-za/',      copy: 'Tracks VAT against your R1,000,000 threshold and generates returns for SARS.' },
+  ZA: { name: 'Sage',       url: 'https://www.sage.com/en-za/',      copy: 'Tracks VAT against your R2,300,000 threshold and generates returns for SARS.' },
 };
 
 function updateAffiliate(countryCode) {

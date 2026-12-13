@@ -28,7 +28,7 @@ Each guide states the exact registration threshold, standard rate, and filing de
 - [Italy VAT Registration Guide](https://vatchecker.org/italy-vat-guide.html): €85,000 regime forfettario threshold, 22% standard rate.
 - [Netherlands VAT (BTW) Registration Guide](https://vatchecker.org/netherlands-vat-guide.html): No minimum threshold (KOR exemption below €20,000), 21% standard rate.
 - [New Zealand GST Registration Guide](https://vatchecker.org/new-zealand-gst-guide.html): NZ$60,000 threshold, 15% standard rate.
-- [South Africa VAT Registration Guide](https://vatchecker.org/south-africa-vat-guide.html): R1,000,000 compulsory threshold (R50,000 voluntary), 15% standard rate.
+- [South Africa VAT Registration Guide](https://vatchecker.org/south-africa-vat-guide.html): R2,300,000 compulsory threshold (R120,000 voluntary) from 1 April 2026, 15% standard rate.
 
 ## Deep-dive guides
 
