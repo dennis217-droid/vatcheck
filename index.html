@@ -1316,7 +1316,11 @@ function checkVAT() {
   // pct: real percentage, uncapped — used for display
   const pct = country.threshold > 0 ? (revenue / country.threshold) * 100 : 100;
   const gap = country.threshold > 0 ? Math.max(country.threshold - revenue, 0) : 0;
-  const mustRegister = country.threshold === 0 || revenue >= country.threshold;
+  // Australia and New Zealand require registration on reaching the threshold;
+  // the other countries only once turnover goes over it.
+  const atThresholdCounts = countryCode === 'AU' || countryCode === 'NZ';
+  const mustRegister = country.threshold === 0 || revenue > country.threshold ||
+    (atThresholdCounts && revenue === country.threshold);
   const effectivelyRegistered = mustRegister || voluntary;
   const vatAmount = revenue * (country.rate / 100);
 
@@ -1387,7 +1391,8 @@ function checkVAT() {
   document.getElementById('row-gap').textContent =
     country.threshold === 0 ? 'No threshold applies'
     : gap > 0 ? fmt(country.symbol, gap) + ' remaining'
-    : 'Threshold exceeded';
+    : mustRegister ? (revenue > country.threshold ? 'Threshold exceeded' : 'Threshold reached')
+    : 'At the threshold';
   document.getElementById('row-vat-amount').textContent =
     effectivelyRegistered ? fmt(country.symbol, vatAmount) + ' / yr' : 'N/A — not registered';
   document.getElementById('row-tax-name').textContent = country.taxName;

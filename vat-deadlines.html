@@ -280,6 +280,7 @@
     {"@type": "Country", "name": "Germany"},
     {"@type": "Country", "name": "Ireland"},
     {"@type": "Country", "name": "India"},
+    {"@type": "Country", "name": "Italy"},
     {"@type": "Country", "name": "Netherlands"},
     {"@type": "Country", "name": "New Zealand"},
     {"@type": "Country", "name": "South Africa"}
@@ -981,13 +982,14 @@ function detectGeolocation() {
     .then(data => {
       const countryMap = {
         'GB': 'UK', 'AU': 'AU', 'CA': 'CA', 'DE': 'DE', 'IE': 'IE',
-        'IN': 'IN', 'NL': 'NL', 'NZ': 'NZ', 'ZA': 'ZA'
+        'IN': 'IN', 'IT': 'IT', 'NL': 'NL', 'NZ': 'NZ', 'ZA': 'ZA'
       };
       const countryCode = countryMap[data.country_code];
       if (countryCode) {
         document.getElementById('country').value = countryCode;
-        onCountryChange();
       }
+      // Visitors elsewhere get the default country rather than a blank calculator.
+      onCountryChange();
     })
     .catch(() => {
       onCountryChange();
